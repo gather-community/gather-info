@@ -22,9 +22,12 @@ category_dir: /
 baseurl:
 
 # The URL of your actual domain. This will be used to make absolute links in the RSS feed.
-url: http://info.gather.coop/
+url: https://info.gather.coop
 
 theme: jekyll-theme-minimal
+
+plugins:
+  - jekyll-redirect-from
 
 #### Under the Hood Stuff #####
 
@@ -64,12 +67,14 @@ features:
     url: /features/groups
   - title: Work
     url: /features/work
-  - title: Reservations
-    url: /features/reservations
+  - title: Calendars
+    url: /features/calendars
   - title: Billing
     url: /features/billing
   - title: Wiki
     url: /features/wiki
+  - title: Google Drive
+    url: /features/google-drive
 
 faqs:
   - title: Directory & User Management
@@ -77,14 +82,17 @@ faqs:
     page_title: Directory
     slug: directory
     link: true
+  - title: Groups
+    slug: groups
+    link: true
   - title: Meals
     slug: meals
     link: true
   - title: Pricing & Sustainability
     title_slug: pricing--sustainability
     slug: pricing
-  - title: Reservations
-    slug: reservations
+  - title: Calendars
+    slug: calendars
     link: true
   - title: Wiki
     slug: wiki

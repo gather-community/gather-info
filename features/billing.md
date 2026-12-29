@@ -13,3 +13,7 @@ In Gather, each household has a billing account. This allows meal expenses to be
 * Ability to [adjust meal signups](/assets/screenshots/finalize-meal.png) at time of finalizing to accommodate late signups
 * Cooks can receive a credit in lieu of reimbursement for grocery expenses
 * Adjustable, per-household credit limits
+* Late fees applied to all overdue accounts in one step
+* Custom transaction types for your community's own kinds of charges and credits
+* Billing templates for charging many households at once, such as monthly dues for every household of a given member type
+* Account and transaction data exportable to CSV

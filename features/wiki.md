@@ -4,7 +4,7 @@ slug: wiki
 
 # Wiki
 
-Gather is the [hub for all your community information](/assets/screenshots/ts-wiki.png). Members never need ask "Where do I find that info?" ever again.
+Gather is the [hub for all your community information](/assets/screenshots/wiki.png). Members never need ask "Where do I find that info?" ever again.
 
 * Great for information that needs frequent and easy access
 * Content can be authored in [Markdown](https://www.markdowntutorial.com/) for simplicity or HTML for greater control

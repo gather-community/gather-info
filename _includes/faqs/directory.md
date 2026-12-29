@@ -17,7 +17,9 @@ Having children in Gather is useful for things like listing them in the member d
 | Role | Abilities |
 |---|---|
 | Admin | All |
+| Cluster Admin | All, in every community of a multi-community cluster |
 | Biller | View and update accounts, send statements, apply late fees, etc. |
+| Calendar Coordinator | Create and update calendars, manage all events |
 | Meals Coordinator | Create and update meals and meals formulas, send meals messages |
 | Work Coordinator | Create and update jobs and periods, change shift assignments |
 | Photographer | Update member photos |

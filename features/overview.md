@@ -9,14 +9,17 @@ Gather handles many aspects of living together including:
 * [Shared meals](/features/meals)
 * [Member directory](/features/directory)
 * [Group communication](/features/groups)
-* [Room and resource reservations](/features/reservations)
+* [Calendars and resource booking](/features/calendars)
 * [Shared work](/features/work)
 * [Wiki of community information](/features/wiki)
+* [Google Drive integration](/features/google-drive)
 
 It features:
 
 * A beautiful design, delightful and easy to use
 * Easy sign-in with a Google account or email/password
+* Search everything at once: people, households, events, meals, groups, wiki pages, and more
+* Members choose which emails they get on their notification settings page
 * Security-first construction using industry-standard frameworks and libraries
 * High reliability with 99.99% uptime
 * [Responsive design](/assets/screenshots/meals-index-mobile.png) looks and works great on [smartphones](/assets/screenshots/view-meal-mobile.png), [tablets](/assets/screenshots/profile-tablet.png), laptops, and desktops

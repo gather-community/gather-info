@@ -18,10 +18,10 @@ where there is near-total participation in the work system and about 300 hours o
 * To promote equitable sharing, the system can automatically compute a quota for each worker based on the total amount of hours of work needed.
 * If using the quota system, all adults receive an equal share of the work by default, but shares can be adjusted to grant accommodations as needed.
 * Job choosing can optionally be conducted in rounds to reduce the number of people picking jobs at once.
+* Meal jobs are created from the meals system automatically, and stay in sync when meal workers change.
 
 Coming soon:
 
-* Integration with the meals system for easier management of meals jobs
 * Member-tailored job choosing announcements
 
 {% include faq-section.md slug=page.slug %}

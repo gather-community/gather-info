@@ -14,12 +14,13 @@ Gather's initial purpose was as a meals administration system. Gather communitie
 * A pretty, printable [summary sheet](/assets/screenshots/meal-summary.png) for cooks
 * Customizable meal roles (assistant cook, cleaner, etc.)
 * Email reminders for workers, diners, and head cook menu entry
-* Automatic integration with facility [reservations](/features/reservations)
+* Meals automatically book their rooms on the [calendars](/features/calendars)
+* Meal jobs sync automatically with the [work system](/features/work)
+* CSV import and export
 * Ability to easily email meal attendees
 
 Coming soon:
 
 * Auto-signup (for communities with a full-participation/opt-out model)
-* CSV import & export
 
 {% include faq-section.md slug=page.slug %}

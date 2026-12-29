@@ -28,6 +28,7 @@ Use Gather instead of Google Groups or other similar solutions. The benefits are
 * For moderators or list administrators who want to edit Mailman settings, accessing the Mailman UI is easy with single-sign on.
 * Users also don't need to sign in to a separate system to see list archives.
 * It's easy for community members to see who is in what group and on what list. Viewing a user's profile also shows what groups they are in.
+* Lists can use your community's own email domain (e.g. `garden@yourcommunity.org`).
 * Your private message data is housed at Gather, which is fully accountable to you, unlike major ad-supported corporations like Google. Your data stays private and is not sold or analyzed.
 
 ## Discourse Forums
@@ -37,7 +38,5 @@ You can also use Discourse, the popular and fully featured forum platform, for c
 Like Mailman, Gather hosts its own Discourse instance, so that all your data remains under one roof.
 
 Signing in to Discourse is completely automatic if you are already signed in to Gather. No more passwords to remember. User accounts are synchronized transparently.
-
-Gather Groups will also soon be synchronized with Discourse groups for deeper integration. That feature is under development.
 
 {% include faq-section.md slug=page.slug %}
