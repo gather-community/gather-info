@@ -5,7 +5,7 @@ We have chosen a very well established technology stack to ensure Gather's longe
 * Web: Ruby on Rails
 * Database: PostgreSQL
 * Search: Elasticsearch
-* Frontend: Stimulus, Bootstrap, Tailwind
+* Frontend: Stimulus, jQuery, Backbone, Bootstrap, Tailwind
 * Data Viz: D3
 
 #### Can we get our data out of Gather for analysis or if we want to go elsewhere?
