@@ -16,6 +16,7 @@ For everyone:
 * [Household pages](/assets/screenshots/household.png)
 * Member info is exportable to CSV
 * Easily scannable lists of vehicles, birthdays, and roles
+* Memorial pages to remember members who have died, where neighbors can share messages
 
 For admins:
 
