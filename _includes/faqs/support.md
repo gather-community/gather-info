@@ -4,14 +4,12 @@ It depends on the type of help you need!
 
 * **Check this page** first to see if your question has already been answered.
 * **Basic help** with using the system should be provided within the community wherever possible. This allows more time for Gather staff to work on making the system better.
-* **The broader community** is also available for help via the Gather discussion forum (coming soon).
-* **Bugs** should be reported by [contacting Gather staff](/contact)
+* **The broader community** is also available for help via the [Gather support forum](https://support.forum.gather.coop).
+* **Bugs** should be reported on the [support forum](https://support.forum.gather.coop) or by [contacting Gather staff](/contact)
 
 #### Is there any documentation?
 
-Not yet but there will be. We have been focusing our resources to date on building functionality, and relying on communities members to support each other in using Gather.
-
-We recognize documentation is necessary, especially for some areas of the system. We will cover the most commonly asked questions in this document for now. When more substantial documentation is rolled out, we will move much of this content there.
+Most forms in Gather have help text beneath their fields, and some features, such as Google Drive, have a setup guide built in. The answers on this page cover the most commonly asked questions, and the [support forum](https://support.forum.gather.coop) has many more questions and answers from other communities.
 
 #### Is there a venue where we can discuss Gather with other users?
 

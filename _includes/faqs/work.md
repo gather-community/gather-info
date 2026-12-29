@@ -23,11 +23,10 @@ The system was built to suit the needs of Touchstone Cohousing. At that communit
 1. Chosen jobs are automatically added to members' calendars.
 1. Email reminders are sent throughout the work period to help ensure workers show up for their jobs.
 
-#### How will the meals system integration work?
+#### How does the meals system integration work?
 
-Once meals are created, they will be able to be imported into a work period, whereupon jobs and shifts
-will be automatically created and linked. Future updates to a meal's workers will be reflected in both systems.
-Calendar exports and reminders for meals jobs will be unified as well.
+A work period can be set to sync with meals. Jobs and shifts are then created automatically for the meal roles
+you choose, and changes to a meal's workers are reflected in both systems.
 
 #### What about children?
 
