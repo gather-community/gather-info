@@ -22,7 +22,7 @@ We do not believe in data lock-in!
 
 Not yet. What would you need one for? [Let's talk](/contact).
 
-#### What about calendars? Email? File storage? Other features?
+#### What other features are planned?
 
 See the [planned feature roadmap](/roadmap) for what we have in store. If your idea isn't there, [let us know](/contact).
 
